@@ -17,13 +17,13 @@
   --text: #fafafa;
   --text-muted: #a1a1aa;
   --text-subtle: #71717a;
-  --accent: #10b981;
-  --accent-bright: #34d399;
-  --accent-soft: rgba(16, 185, 129, 0.12);
-  --accent-border: rgba(16, 185, 129, 0.28);
+  --accent: #3b82f6;
+  --accent-bright: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --accent-border: rgba(59, 130, 246, 0.32);
   --shadow: 0 20px 45px -20px rgba(0, 0, 0, 0.65);
   --grid-line: rgba(255, 255, 255, 0.03);
-  --glow-color: rgba(16, 185, 129, 0.12);
+  --glow-color: rgba(59, 130, 246, 0.16);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -40,13 +40,13 @@
   --text: #09090b;
   --text-muted: #52525b;
   --text-subtle: #71717a;
-  --accent: #059669;
-  --accent-bright: #047857;
-  --accent-soft: rgba(5, 150, 105, 0.09);
-  --accent-border: rgba(5, 150, 105, 0.26);
+  --accent: #2563eb;
+  --accent-bright: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --accent-border: rgba(37, 99, 235, 0.28);
   --shadow: 0 20px 40px -24px rgba(9, 9, 11, 0.14);
   --grid-line: rgba(9, 9, 11, 0.035);
-  --glow-color: rgba(5, 150, 105, 0.09);
+  --glow-color: rgba(37, 99, 235, 0.12);
 }
 
 /* Base Reset */
@@ -285,7 +285,7 @@ code {
 .btn-primary {
   background: var(--accent);
   color: #ffffff;
-  box-shadow: 0 8px 24px -10px rgba(16, 185, 129, 0.65);
+  box-shadow: 0 8px 24px -10px rgba(59, 130, 246, 0.68);
 }
 
 .btn-primary:hover {
@@ -338,7 +338,7 @@ code {
   height: 8px;
   border-radius: 50%;
   background: var(--accent-bright);
-  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22);
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.24);
 }
 
 .hero-title {
@@ -419,21 +419,23 @@ code {
 }
 
 .avatar {
-  width: 68px;
-  height: 68px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, var(--accent) 0%, #0ea5e9 100%);
+  width: 82px;
+  height: 82px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 50% 25%, rgba(96, 165, 250, 0.28) 0%, rgba(30, 58, 138, 0.45) 100%);
+  border: 1px solid var(--accent-border);
   display: grid;
   place-items: center;
   overflow: hidden;
   flex-shrink: 0;
-  box-shadow: 0 10px 25px -10px rgba(16, 185, 129, 0.5);
+  box-shadow: 0 10px 25px -10px rgba(59, 130, 246, 0.5);
 }
 
 .avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top center;
 }
 
 .avatar-initials {
