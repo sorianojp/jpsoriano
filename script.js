@@ -132,7 +132,7 @@
 
     const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
-    window.location.href = `mailto:johnpaul.soriano.6197@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:jp.soriano@udd.edu.ph?subject=${subject}&body=${body}`;
 
     if (formNote) {
       formNote.textContent = 'Opening your email client with your message pre-filled...';
