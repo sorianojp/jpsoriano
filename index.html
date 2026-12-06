@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Paul Soriano, MIT — Senior Web Developer & IT Educator</title>
+  <meta name="description" content="Portfolio of John Paul Soriano, MIT — Senior Web Developer, IT Educator, and Systems Engineer building large-scale web and mobile platforms supporting 15,000+ active users." />
+  <meta property="og:title" content="John Paul Soriano, MIT — Portfolio" />
+  <meta property="og:description" content="Senior Web Developer at Arzatech, IT Educator & MIS Specialist. Building scalable Laravel, web, and mobile ecosystems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jpsoriano.dev/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" aria-label="John Paul Soriano Home">
+        <span class="brand-mark">JP</span>
+        <span class="brand-text">Soriano<span class="accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Talk</a>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <ul class="mobile-nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container" id="about">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Senior Web Developer · MIT</span>
+        </div>
+
+        <h1 class="hero-title">
+          John Paul Soriano<span class="accent">,</span> <span class="title-credential">MIT</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          I architect and ship reliable, large-scale <strong>web &amp; mobile platforms</strong> for educational institutions and independent clients—currently supporting <strong>15,000+ active users</strong> across production ecosystems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            View Projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/sorianojp" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+            <span>github.com/sorianojp</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sorianojp" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+            </svg>
+            <span>linkedin.com/in/sorianojp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile & Impact Bento Card -->
+      <aside class="hero-card reveal" aria-label="Profile overview and key metrics">
+        <div class="profile-header">
+          <div class="avatar" aria-hidden="true">
+            <!-- To use your photo, place headshot.jpg in assets/ and uncomment the img tag below -->
+            <!-- <img src="assets/headshot.jpg" alt="John Paul Soriano" /> -->
+            <span class="avatar-initials">JPS</span>
+          </div>
+          <div class="profile-meta">
+            <h2 class="profile-name">John Paul Soriano</h2>
+            <p class="profile-role">Senior Web Developer @ Arzatech</p>
+            <p class="profile-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              San Carlos City, Pangasinan, PH
+            </p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <span class="metric-value">15,000+</span>
+            <span class="metric-label">Active Users Supported</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">7+ yrs</span>
+            <span class="metric-label">Production Engineering</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">10+</span>
+            <span class="metric-label">Web &amp; Mobile Systems</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">MIT</span>
+            <span class="metric-label">Universidad de Dagupan</span>
+          </div>
+        </div>
+
+        <div class="card-footer-strip">
+          <span class="mono-tag">PHP Laravel</span>
+          <span class="mono-tag">MySQL &amp; MSSQL</span>
+          <span class="mono-tag">LEMP &amp; Cloudflare</span>
+          <span class="mono-tag">iOS &amp; Android</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="section-title">Production Systems &amp; Apps</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web Platforms</button>
+          <button class="filter-btn" type="button" data-filter="mobile" role="tab" aria-selected="false">Mobile Apps</button>
+          <button class="filter-btn" type="button" data-filter="campus" role="tab" aria-selected="false">Campus Systems</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1: STEP LMS -->
+        <article class="project-card featured reveal" data-category="web mobile campus">
+          <div class="project-top">
+            <span class="project-badge">Featured · Web, Android &amp; iOS</span>
+            <a href="https://udd.steps.com.ph" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit STEP LMS">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+            </a>
+          </div>
+          <h3 class="project-title">STEP LMS Ecosystem</h3>
+          <p class="project-desc">
+            Full-scale Learning Management System engineered for Universidad de Dagupan, powering coursework, assessments, and institutional learning across web, Android, and iOS for thousands of students and faculty.
+          </p>
+          <div class="project-links">
+            <a href="https://udd.steps.com.ph" target="_blank" rel="noopener noreferrer" class="pill-link">udd.steps.com.ph ↗</a>
+            <span class="pill-badge">Play Store</span>
+            <span class="pill-badge">App Store</span>
+          </div>
+          <div class="tech-tags">
+            <span>Laravel</span>
+            <span>MySQL</span>
+            <span>Tailwind</span>
+            <span>Mobile Apps</span>
+          </div>
+        </article>
+
+        <!-- Project 2: Student Portal -->
+        <article class="project-card featured reveal" data-category="web mobile campus">
+          <div class="project-top">
+            <span class="project-badge">Featured · Web, Android &amp; iOS</span>
+            <a href="https://portal.udd.edu.ph" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit UdD Student Portal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+            </a>
+          </div>
+          <h3 class="project-title">UdD Student Portal</h3>
+          <p class="project-desc">
+            Centralized academic portal giving students real-time access to schedules, grades, enrollment records, and campus updates via web browser and dedicated Android &amp; iOS apps.
+          </p>
+          <div class="project-links">
+            <a href="https://portal.udd.edu.ph" target="_blank" rel="noopener noreferrer" class="pill-link">portal.udd.edu.ph ↗</a>
+            <span class="pill-badge">Play Store</span>
+            <span class="pill-badge">App Store</span>
+          </div>
+          <div class="tech-tags">
+            <span>Laravel</span>
+            <span>Blade</span>
+            <span>Alpine.js</span>
+            <span>REST API</span>
+          </div>
+        </article>
+
+        <!-- Project 3: Official Website -->
+        <article class="project-card reveal" data-category="web campus">
+          <div class="project-top">
+            <span class="project-badge">Web Platform</span>
+            <a href="https://udd.edu.ph" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit Universidad de Dagupan Official Website">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+            </a>
+          </div>
+          <h3 class="project-title">Universidad de Dagupan Website</h3>
+          <p class="project-desc">
+            Official institutional web presence for Universidad de Dagupan, backed by LEMP infrastructure and Cloudflare DNS management for high availability and performance.
+          </p>
+          <div class="project-links">
+            <a href="https://udd.edu.ph" target="_blank" rel="noopener noreferrer" class="pill-link">udd.edu.ph ↗</a>
+          </div>
+          <div class="tech-tags">
+            <span>Laravel</span>
+            <span>LEMP</span>
+            <span>Cloudflare</span>
+          </div>
+        </article>
+
+        <!-- Project 4: Expend Diary -->
+        <article class="project-card reveal" data-category="mobile">
+          <div class="project-top">
+            <span class="project-badge">iOS Mobile App</span>
+          </div>
+          <h3 class="project-title">Expend Diary</h3>
+          <p class="project-desc">
+            Clean, intuitive personal expense tracking mobile application published on the Apple App Store, designed for fast daily logging and clear spending insights.
+          </p>
+          <div class="project-links">
+            <span class="pill-badge">Published on App Store</span>
+          </div>
+          <div class="tech-tags">
+            <span>iOS</span>
+            <span>Mobile UX</span>
+            <span>Finance</span>
+          </div>
+        </article>
+
+        <!-- Project 5: Document Request System -->
+        <article class="project-card reveal" data-category="web campus">
+          <div class="project-top">
+            <span class="project-badge">Web Platform</span>
+            <a href="https://request.udd.edu.ph" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit Document Request System">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"></path></svg>
+            </a>
+          </div>
+          <h3 class="project-title">Document Request System (UdD)</h3>
+          <p class="project-desc">
+            Online registrar request and tracking platform enabling students and alumni to request transcripts, certifications, and academic documents without physical queues.
+          </p>
+          <div class="project-links">
+            <a href="https://request.udd.edu.ph" target="_blank" rel="noopener noreferrer" class="pill-link">request.udd.edu.ph ↗</a>
+          </div>
+          <div class="tech-tags">
+            <span>Laravel</span>
+            <span>MySQL</span>
+            <span>Workflow Automation</span>
+          </div>
+        </article>
+
+        <!-- Project 6: Attendance Monitoring (ISUdD) -->
+        <article class="project-card reveal" data-category="mobile campus">
+          <div class="project-top">
+            <span class="project-badge">Android Mobile App</span>
+          </div>
+          <h3 class="project-title">Attendance Monitoring (ISUdD)</h3>
+          <p class="project-desc">
+            Institutional attendance tracking mobile application deployed on Google Play Store to streamline daily attendance capture and reporting.
+          </p>
+          <div class="project-links">
+            <span class="pill-badge">Published on Play Store</span>
+          </div>
+          <div class="tech-tags">
+            <span>Android</span>
+            <span>API Integration</span>
+            <span>Campus Ops</span>
+          </div>
+        </article>
+
+        <!-- Project 7: Dev Path -->
+        <article class="project-card reveal" data-category="web">
+          <div class="project-top">
+            <span class="project-badge">Web Application</span>
+          </div>
+          <h3 class="project-title">Dev Path</h3>
+          <p class="project-desc">
+            Interactive developer learning and progression platform built to guide aspiring software engineers through structured technical tracks and milestones.
+          </p>
+          <div class="tech-tags">
+            <span>Web App</span>
+            <span>Tailwind CSS</span>
+            <span>EdTech</span>
+          </div>
+        </article>
+
+        <!-- Project 8: Queuing System -->
+        <article class="project-card reveal" data-category="campus web">
+          <div class="project-top">
+            <span class="project-badge">Campus System</span>
+          </div>
+          <h3 class="project-title">Queuing System for UdD</h3>
+          <p class="project-desc">
+            Campus-wide digital queuing solution optimizing student and visitor flow across administrative offices and registrar windows.
+          </p>
+          <div class="tech-tags">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>Real-time Display</span>
+          </div>
+        </article>
+
+        <!-- Project 9: QR Code Contact Tracing -->
+        <article class="project-card reveal" data-category="campus web">
+          <div class="project-top">
+            <span class="project-badge">Campus System</span>
+          </div>
+          <h3 class="project-title">QR Code Contact Tracing (UdD)</h3>
+          <p class="project-desc">
+            Rapid QR-based entry logging and contact tracing platform deployed across campus checkpoints for fast, contactless verification.
+          </p>
+          <div class="tech-tags">
+            <span>QR Scanning</span>
+            <span>Laravel</span>
+            <span>Health &amp; Safety</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section container" id="experience">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">Career &amp; Academics</p>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+      </div>
+
+      <div class="two-col-layout">
+        <!-- Experience Timeline -->
+        <div class="timeline reveal">
+          <h3 class="column-heading">Work Experience</h3>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2019 — Present</span>
+              <span class="timeline-place">Dagupan City</span>
+            </div>
+            <h4 class="timeline-role">Senior Web Developer</h4>
+            <p class="timeline-org">Arzatech</p>
+            <p class="timeline-desc">
+              Spearheaded the end-to-end design, development, deployment, and maintenance of large-scale web and mobile solutions for educational institutions and independent clients, supporting <strong>15,000+ active users</strong> across multiple platforms.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2022 — 2025</span>
+              <span class="timeline-place">Dagupan City</span>
+            </div>
+            <h4 class="timeline-role">Part-Time BSIT / MIT Professor</h4>
+            <p class="timeline-org">Universidad de Dagupan</p>
+            <p class="timeline-desc">
+              Taught and mentored undergraduate (BSIT) and graduate (MIT) students, developed and updated curriculum materials, and guided capstone and software engineering projects.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2022 — 2025</span>
+              <span class="timeline-place">Dagupan City</span>
+            </div>
+            <h4 class="timeline-role">Part-Time MIS Staff</h4>
+            <p class="timeline-org">Universidad de Dagupan</p>
+            <p class="timeline-desc">
+              Managed university MIS infrastructure and applications—including an Ubuntu-hosted MSSQL server with automated six-hour cloud backups, JSP/Tomcat school systems, and Cloudflare DNS management for <code>udd.edu.ph</code>—ensuring high uptime and technical reliability.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2016 — 2017</span>
+              <span class="timeline-place">Calasiao</span>
+            </div>
+            <h4 class="timeline-role">Laboratory Custodian</h4>
+            <p class="timeline-org">Señor Tesoro College Inc.</p>
+            <p class="timeline-desc">
+              Managed daily operations and maintenance of a 30-seat computer laboratory, performing hardware diagnostics, workstation upkeep, and network troubleshooting.
+            </p>
+          </article>
+        </div>
+
+        <!-- Education Column -->
+        <div class="education-col reveal">
+          <h3 class="column-heading">Education</h3>
+
+          <article class="edu-card">
+            <div class="edu-header">
+              <span class="edu-badge">Graduate Degree</span>
+              <span class="timeline-date">2022 — 2024</span>
+            </div>
+            <h4 class="edu-degree">Master in Information Technology (MIT)</h4>
+            <p class="edu-school">Universidad de Dagupan · Dagupan City</p>
+            <p class="edu-note">
+              Advanced graduate training in enterprise systems architecture, IT management, and applied software engineering.
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-header">
+              <span class="edu-badge">Bachelor's Degree</span>
+              <span class="timeline-date">2017 — 2021</span>
+            </div>
+            <h4 class="edu-degree">BS in Information Technology</h4>
+            <p class="edu-school">Universidad de Dagupan · Dagupan City</p>
+            <p class="edu-note">
+              Foundation in software development, database systems, networking, and systems administration.
+            </p>
+          </article>
+
+          <div class="highlight-box">
+            <p class="highlight-label">Engineering Philosophy</p>
+            <p class="highlight-quote">
+              “Build systems that stay dependable under real institutional scale—automated backups, clean architecture, and interfaces students and staff genuinely enjoy using.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section container" id="skills">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">Technical Arsenal</p>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon" aria-hidden="true">{ }</span>
+            <h3>Backend &amp; Databases</h3>
+          </div>
+          <div class="skill-pills">
+            <span>PHP Laravel</span>
+            <span>MySQL</span>
+            <span>MSSQL</span>
+            <span>JSP / Tomcat</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon" aria-hidden="true">◈</span>
+            <h3>Frontend &amp; UI</h3>
+          </div>
+          <div class="skill-pills">
+            <span>Tailwind CSS</span>
+            <span>Alpine.js</span>
+            <span>Blade</span>
+            <span>Bootstrap</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon" aria-hidden="true">⌘</span>
+            <h3>Infrastructure &amp; DevOps</h3>
+          </div>
+          <div class="skill-pills">
+            <span>LEMP Stack</span>
+            <span>Ubuntu Server</span>
+            <span>Cloudflare DNS</span>
+            <span>Automated Cloud Backups</span>
+            <span>Git</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-head">
+            <span class="skill-icon" aria-hidden="true">✦</span>
+            <h3>AI-Assisted Engineering &amp; Networks</h3>
+          </div>
+          <div class="skill-pills">
+            <span>Claude Code</span>
+            <span>Gemini</span>
+            <span>Cisco Routing &amp; Switching</span>
+            <span>CyberOps</span>
+            <span>Hardware Diagnostics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & National Certificates -->
+    <section class="section container" id="credentials">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">Verified Qualifications</p>
+          <h2 class="section-title">Certifications &amp; Training</h2>
+        </div>
+      </div>
+
+      <div class="credentials-layout">
+        <!-- National Certificates -->
+        <div class="cred-group reveal">
+          <h3 class="column-heading">National Certificates (TESDA)</h3>
+          <div class="cred-list">
+            <div class="cred-item">
+              <div class="cred-mark">NC II</div>
+              <div>
+                <h4>Computer System Servicing NC II</h4>
+                <p>Technical Education and Skills Development Authority</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">NC II</div>
+              <div>
+                <h4>Computer Hardware Servicing NC II</h4>
+                <p>Technical Education and Skills Development Authority</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="column-heading mt-lg">Data Science &amp; Analytics</h3>
+          <div class="cred-list">
+            <div class="cred-item">
+              <div class="cred-mark">DS</div>
+              <div>
+                <h4>Data Science</h4>
+                <p>CIIT College of Arts and Technology</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">DA</div>
+              <div>
+                <h4>Data Science &amp; Data Analytics with Big Data</h4>
+                <p>MST Connect</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cisco Networking Academy -->
+        <div class="cred-group reveal">
+          <h3 class="column-heading">Cisco Networking Academy (CCNA &amp; Instructor)</h3>
+          <div class="cred-list">
+            <div class="cred-item">
+              <div class="cred-mark">CCNA</div>
+              <div>
+                <h4>CCNA R&amp;S: Routing and Switching Essentials</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">CCNA</div>
+              <div>
+                <h4>CCNA R&amp;S: Scaling Networks</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">INST</div>
+              <div>
+                <h4>Instructor Training: Introduction to Networks</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">INST</div>
+              <div>
+                <h4>Instructor Training: Switching, Routing &amp; Wireless Essentials</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">INST</div>
+              <div>
+                <h4>Instructor Training: Enterprise, Network, Security and Automation</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-mark">OPS</div>
+              <div>
+                <h4>Instructor Training: CyberOps Associate</h4>
+                <p>Cisco Networking Academy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section container" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-info">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 class="section-title">Let's build something dependable together.</h2>
+          <p class="contact-lead">
+            Available for web &amp; mobile system architecture, Laravel engineering, technical consulting, and academic collaboration.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-wrap">
+                <a href="mailto:johnpaul.soriano.6197@gmail.com" class="contact-value">johnpaul.soriano.6197@gmail.com</a>
+                <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="johnpaul.soriano.6197@gmail.com">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+639273600035" class="contact-value">0927 360 0035</a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Tandoc, San Carlos City, Pangasinan</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="Juan Dela Cruz" required />
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">Your Email</label>
+            <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">
+            Send via Email Client
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+            </svg>
+          </button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> John Paul Soriano, MIT. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="https://github.com/sorianojp" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/sorianojp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:johnpaul.soriano.6197@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
